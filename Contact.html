@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us</title>
+  <link rel="stylesheet" href="./style.css" />
+  <link rel="stylesheet" href="/static/style.css" />
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container">
+        <a class="navbar-brand" href="/">Dealership Portal</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="/">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="/about">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="/contact">Contact Us</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container py-5">
+    <div class="row g-4 align-items-center mb-5">
+      <div class="col-lg-7">
+        <h1 class="mb-3">Contact Us</h1>
+        <p class="lead text-muted">
+          Have questions about vehicle pricing, dealer evaluations, or platform support?
+          Reach out to our team using the contact details below.
+        </p>
+
+        <div class="card shadow-sm mt-4">
+          <div class="card-body">
+            <h2 class="h5 card-title mb-3">Contact Details</h2>
+            <p class="mb-2"><strong>Address:</strong> 450 Commerce Parkway, Suite 200, Austin, TX 78701</p>
+            <p class="mb-2"><strong>Phone:</strong> <a href="tel:+15125550194">+1 (512) 555-0194</a></p>
+            <p class="mb-2"><strong>Email:</strong> <a href="mailto:support@dealershipportal.example.com">support@dealershipportal.example.com</a></p>
+            <p class="mb-0"><strong>Hours:</strong> Monday – Friday, 9:00 AM – 6:00 PM</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-5">
+        <img
+          src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80"
+          alt="Customer support and operations office"
+          class="img-fluid rounded shadow-sm"
+        />
+      </div>
+    </div>
+
+    <div class="card shadow-sm">
+      <div class="card-body p-4">
+        <h2 class="h5 mb-3">Send Us a Message</h2>
+        <form action="#" method="post">
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label for="fullName" class="form-label">Full Name</label>
+              <input type="text" class="form-control" id="fullName" name="full_name" required />
+            </div>
+            <div class="col-md-6">
+              <label for="emailAddress" class="form-label">Email Address</label>
+              <input type="email" class="form-control" id="emailAddress" name="email" required />
+            </div>
+            <div class="col-12">
+              <label for="messageBox" class="form-label">Message</label>
+              <textarea class="form-control" id="messageBox" name="message" rows="4" required></textarea>
+            </div>
+            <div class="col-12">
+              <button type="submit" class="btn btn-primary">Submit Inquiry</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
